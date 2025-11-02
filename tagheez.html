@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>كول بوينت لصيانة التكيف</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style2.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border position-relative text-warning" style="width: 6rem; height: 6rem;" role="status"></div>
+        <i class="fa fa-laptop-code fa-2x text-warning position-absolute top-50 start-50 translate-middle"></i>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-light px-0 wow fadeIn" data-wow-delay="0.1s">
+        <div class="row gx-0 align-items-center d-none d-lg-flex">
+            <div class="col-lg-6 px-5 text-start">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a class="small text-warning" href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a class="small text-warning" href="#">Career</a></li>
+                    <li class="breadcrumb-item"><a class="small text-warning" href="#">Terms</a></li>
+                    <li class="breadcrumb-item"><a class="small text-warning" href="#">Privacy</a></li>
+                </ol>
+            </div>
+            <div class="col-lg-6 px-5 text-end">
+                <small>Follow us:</small>
+                <div class="h-100 d-inline-flex align-items-center">
+                    <a class="btn-square text-warning border-end rounded-0" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn-square text-warning border-end rounded-0" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn-square text-warning border-end rounded-0" href=""><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn-square text-warning pe-0" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Brand & Contact Start -->
+    <div class="container-fluid py-4 px-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="row align-items-center top-bar">
+            <div class="col-lg-4 col-md-12 text-center text-lg-start">
+                <a href="" class="navbar-brand m-0 p-0">
+                    <h1 class="fw-bold text-warning m-0"><i class="fa fa-wind me-3"></i>ِCOOL.point</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+            </div>
+            <div class="col-lg-8 col-md-7 d-none d-lg-block">
+                <div class="row">
+                    <div class="col-4">
+                        <div class="d-flex align-items-center justify-content-end">
+                            <div class="flex-shrink-0 btn-lg-square border rounded-circle">
+                                <i class="far fa-clock text-warning"></i>
+                            </div>
+                            <div class="ps-3">
+                                <p class="mb-2">Opening Hour</p>
+                                <h6 class="mb-0"> 8:00 - 23:00</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="d-flex align-items-center justify-content-end">
+                            <div class="flex-shrink-0 btn-lg-square border rounded-circle">
+                                <i class="fa fa-phone text-warning"></i>
+                            </div>
+                            <div class="ps-3">
+                                <p class="mb-2">Call Us</p>
+                                <h6 class="mb-0">+011 569 475019</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="d-flex align-items-center justify-content-end">
+                            <div class="flex-shrink-0 btn-lg-square border rounded-circle">
+                                <i class="far fa-envelope text-warning"></i>
+                            </div>
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Brand & Contact End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-warning navbar-dark sticky-top py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand ms-3 d-lg-none">COOl.point</a>
+        <button type="button" class="navbar-toggler me-3" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav me-auto p-3 p-lg-0">
+                <a href="index.html"   class="nav-item nav-link ">الرئيسيه</a>
+                <a href="about.html"   class="nav-item nav-link">عن الشركة</a>
+                <a href="service.html" class="nav-item nav-link">خدماتنا</a>
+                <a href="project.html" class="nav-item nav-link">اعمالنا</a>
+                <a href="tagheez.html" class="nav-item nav-link active">تجهيزات التكيف</a>
+                <a href="syana.html"   class="nav-item nav-link ">صيانات التكيف</a>
+                <a href="tarkeeb.html" class="nav-item nav-link ">تركيبات التكيف</a>
+                
+            </div>
+           
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+<!-- Carousel Start -->
+<div class="container-fluid p-0 mb-5 wow fadeIn" data-wow-delay="0.1s">
+    <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1">
+                <img class="img-fluid" src="img/portfolio/tagheez1.jpg" alt="Image">
+            </button>
+            <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="1" aria-label="Slide 2">
+                <img class="img-fluid" src="img/portfolio/tagheez2.jpg" alt="Image">
+            </button>
+            <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="2" aria-label="Slide 3">
+                <img class="img-fluid" src="img/portfolio/tagheez3.jpg" alt="Image">
+            </button>
+            <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="3" aria-label="Slide 4">
+                <img class="img-fluid" src="img/portfolio/1.jpg" alt="Image">
+            </button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- الشريحة الأولى -->
+            <div class="carousel-item active">
+                <img class="w-100" src="img/portfolio/tagheez1.jpg" alt="Image">
+                <div class="carousel-caption">
+                    <div class="p-3" style="max-width: 900px;">
+                        <h4 class="text-white text-uppercase mb-4 animated zoomIn">كول بوينت لتجهيزات التكييف</h4>
+                        <h1 class="display-1 text-white mb-0 animated zoomIn">ننفذ أعمال التأسيس باحترافية من البداية</h1>
+                        <p class="text-white animated zoomIn" style="font-size: 18px;">
+                            نحن متخصصون في تأسيس وتمديد مواسير التكييف المركزي والسبليت بأعلى جودة ودقة، لتضمن نظام تكييف متكامل وآمن لسنوات طويلة.
+                        </p>
+                        <a href="tel:+201553462502" class="btn btn-success py-3 px-5 animated slideInDown">اتصل بنا الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الشريحة الثانية -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/portfolio/tagheez2.jpg" alt="Image">
+                <div class="carousel-caption">
+                    <div class="p-3" style="max-width: 900px;">
+                        <h4 class="text-white text-uppercase mb-4 animated zoomIn">خدمات تأسيس متكاملة</h4>
+                        <h1 class="display-1 text-white mb-0 animated zoomIn">نقوم بتمديد المواسير وتوصيلات الصرف والتغذية</h1>
+                        <p class="text-white animated zoomIn" style="font-size: 18px;">
+                            تجهيزات كاملة تشمل تمديدات النحاس، العزل الحراري، مواسير الصرف، وسحب الأسلاك — كل ده بأعلى معايير الجودة.
+                        </p>
+                        <a href="tel:+201553462502" class="btn btn-success py-3 px-5 animated slideInDown">اتصل واحجز خدمتك</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الشريحة الثالثة -->
+            <div class="carousel-item">
+                <img class="w-100" src="/img/portfolio/tagheez3.jpg" alt="Image">
+                <div class="carousel-caption">
+                    <div class="p-3" style="max-width: 900px;">
+                        <h4 class="text-white text-uppercase mb-4 animated zoomIn">نجهز المكان قبل التركيب</h4>
+                        <h1 class="display-1 text-white mb-0 animated zoomIn">تصميم وتخطيط دقيق لمسارات المواسير</h1>
+                        <p class="text-white animated zoomIn" style="font-size: 18px;">
+                            نخطط مسارات المواسير بدقة لتناسب ديكور المكان وتضمن أداء مثالي للجهاز بعد التركيب النهائي.
+                        </p>
+                        <a href="tel:+201156947501" class="btn btn-success py-3 px-5 animated slideInDown">تواصل معنا</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الشريحة الرابعة -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/portfolio/1.jpg" alt="Image">
+                <div class="carousel-caption">
+                    <div class="p-3" style="max-width: 900px;">
+                        <h4 class="text-white text-uppercase mb-4 animated zoomIn">كول بوينت لأعمال تجهيزات التكييف</h4>
+                        <h1 class="display-1 text-white mb-0 animated zoomIn">ننفذ مشاريع تجهيز كاملة للشركات والمنازل</h1>
+                        <p class="text-white animated zoomIn" style="font-size: 18px;">
+                            سواء بتجهز فيلا، مكتب، أو مشروع تجاري — كول بوينت تقدم لك كل ما يخص تأسيس وتوصيل أنظمة التكييف بأعلى جودة.
+                        </p>
+                        <a href="tel:+201156947501" class="btn btn-success py-3 px-5 animated slideInDown">اتصل واحجز موعدك</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- أزرار التنقل -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">السابق</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">التالي</span>
+        </button>
+    </div>
+</div>
+<!-- Carousel End -->
+
+
+<!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="h-100">
+                    <h1 class="display-6 mb-5">مرحبًا بكم في كول بوينت لتجهيزات وتأسيس أعمال التكييف</h1>
+                    <div class="row g-4 mb-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 me-3" src="img/icon/icon-07-primary.png" alt="">
+                                <h5 class="mb-0">خبرة هندسية دقيقة</h5>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 me-3" src="img/icon/icon-09-primary.png" alt="">
+                                <h5 class="mb-0">تنفيذ باحترافية وجودة عالية</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mb-4">
+                        في <strong>كول بوينت</strong>، نحن متخصصون في أعمال تجهيز وتأسيس أنظمة التكييف من الألف إلى الياء.  
+                        نعمل على تمديد مواسير النحاس، تنفيذ أعمال الصرف والعزل، وتجهيز جميع التوصيلات قبل تركيب الأجهزة.  
+                        هدفنا هو تقديم تأسيس متكامل يدوم طويلًا ويضمن أداءً مثاليًا لوحدات التكييف مهما كان نوعها.
+                    </p>
+                    <div class="border-top mt-4 pt-4">
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="btn-lg-square bg-warning rounded-circle me-3">
+                                        <a href="tel:+201553462502">
+                                            <i class="fa fa-phone-alt text-white"></i>
+                                        </a>
+                                    </div>
+                                    <h5 class="mb-0"><a href="tel:+201553462502" class="text-dark">+20 11569 47501</a></h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center">
+                                    <div class="btn-lg-square bg-warning rounded-circle me-3">
+                                        <a href="https://wa.me/+2001156947501">
+                                            <i class="fab fa-whatsapp text-white"></i>
+                                        </a>
+                                    </div>
+                                    <h5 class="mb-0"><a href="https://wa.me/+2001156947501" class="text-dark">+20 115 694 7501</a></h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="row g-3">
+                    <div class="col-6 text-end">
+                        <img class="img-fluid w-75 wow zoomIn" data-wow-delay="0.1s" src="img/portfolio/tagheez4.jpg" style="margin-top: 25%;" alt="تجهيز مواسير التكييف">
+                    </div>
+                    <div class="col-6 text-start">
+                        <img class="img-fluid w-100 wow zoomIn" data-wow-delay="0.3s" src="img/portfolio/tagheez5.jpg" alt="تأسيس التكييف">
+                    </div>
+                    <div class="col-6 text-end">
+                        <img class="img-fluid w-50 wow zoomIn" data-wow-delay="0.5s" src="img/portfolio/tagheez6.jpg" alt="عزل مواسير التكييف">
+                    </div>
+                    <div class="col-6 text-start">
+                        <img class="img-fluid w-75 wow zoomIn" data-wow-delay="0.7s" src="img/portfolio/tagheez7.jpg" alt="أعمال تأسيس التكييف">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+   <!-- Facts Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="fact-item bg-light rounded text-center h-100 p-5">
+                    <i class="fa fa-certificate fa-4x text-warning mb-4"></i>
+                    <h5 class="mb-3">سنوات الخبرة</h5>
+                    <h1 class="display-5 mb-0" data-toggle="counter-up">15</h1>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="fact-item bg-light rounded text-center h-100 p-5">
+                    <i class="fa fa-users-cog fa-4x text-warning mb-4"></i>
+                    <h5 class="mb-3">فريق العمل</h5>
+                    <h1 class="display-5 mb-0" data-toggle="counter-up">50</h1>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="fact-item bg-light rounded text-center h-100 p-5">
+                    <i class="fa fa-users fa-4x text-warning mb-4"></i>
+                    <h5 class="mb-3">عملاء راضين</h5>
+                    <h1 class="display-5 mb-0" data-toggle="counter-up">2000</h1>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="fact-item bg-light rounded text-center h-100 p-5">
+                    <i class="fa fa-check fa-4x text-warning mb-4"></i>
+                    <h5 class="mb-3">مشاريع مكتملة</h5>
+                    <h1 class="display-5 mb-0" data-toggle="counter-up">500</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Facts End -->
+
+<!-- About Start -->
+<div class="container-xxl py-5">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="img-border">
+          <img class="img-fluid rounded-3 shadow" src="img/portfolio/tagheez2.jpg" alt="تأسيس مواسير التكييف في مصر - كول بوينت">
+        </div>
+      </div>
+      <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+        <div class="h-100">
+          <h6 class="section-title bg-white text-start text-warning pe-3">عن كول بوينت</h6>
+          <h1 class="display-6 mb-4">
+            متخصصون في <span class="text-warning">تأسيس مواسير التكييف</span> بأعلى معايير الجودة والدقة
+          </h1>
+          <p>
+            في <strong>كول بوينت</strong> نهتم بأدق تفاصيل مرحلة تأسيس مواسير التكييف لأنها الأساس لعمل الجهاز بكفاءة عالية لسنوات طويلة.  
+            نستخدم أفضل أنواع الخامات المعتمدة مثل <strong>المواسير الجنوب أفريقية الأصلية</strong> المعروفة بقوتها ومقاومتها العالية للتلف والتسريب.
+          </p>
+          <p class="mb-4">
+            نعتمد في عملنا على فنيين ذوي خبرة طويلة في تنفيذ خطوط الفريون بدقة واحترافية، مع مراعاة مقاسات المواسير المناسبة لكل جهاز وموقع.  
+            نضمن لك تأسيسًا متينًا وآمنًا يمنحك أداءً مستقرًا للتكييف دون أي مشاكل مستقبلية.
+          </p>
+          <div class="d-flex align-items-center mb-4 pb-2">
+            <img class="flex-shrink-0 rounded-circle shadow" src="img/team-1.jpg" alt="محمد خالد - مؤسس شركة كول بوينت" style="width: 55px; height: 55px;">
+            <div class="ps-3">
+              <h6 class="mb-1">محمد خالد</h6>
+              <small>المؤسس والمدير العام</small>
+            </div>
+          </div>
+          <a class="btn btn-warning text-white rounded-pill py-3 px-5" href="tel:+201553462502">
+            اتصل الآن: 01553462502
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- About End -->
+<!-- Service Start -->
+<div class="container-xxl py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+      <h6 class="section-title bg-white text-center text-warning px-3">خدماتنا</h6>
+      <h1 class="display-6 mb-4">نقدم جميع خدمات تجهيزات وتأسيس أنظمة التكييف بدقة واحترافية</h1>
+      <p class="text-muted">في كول بوينت، نحرص على تقديم خدمات تأسيس احترافية باستخدام أفضل الخامات وأحدث أدوات التنفيذ لضمان الكفاءة والأمان في كل مشروع.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+        <a class="service-item d-block rounded text-center h-100 p-4" href="">
+          <img class="img-fluid rounded mb-4" src="img/portfolio/1.jpg" alt="تأسيس مواسير التكييف">
+          <h4 class="mb-2">تأسيس مواسير التكييف</h4>
+          <p class="text-muted mb-0">نستخدم أفضل أنواع المواسير الجنوب أفريقية المقاومة للتسريب لضمان جودة التبريد وعمر أطول لجهازك.</p>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+        <a class="service-item d-block rounded text-center h-100 p-4" href="">
+          <img class="img-fluid rounded mb-4" src="img/portfolio/tagheez8.jpg" alt="تمديد خطوط الفريون">
+          <h4 class="mb-2">تمديد خطوط الفريون</h4>
+          <p class="text-muted mb-0">تنفيذ تمديدات نحاسية بمعايير دقيقة تضمن سريان الغاز بكفاءة وتحافظ على أداء التكييف لأطول فترة ممكنة.</p>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+        <a class="service-item d-block rounded text-center h-100 p-4" href="">
+          <img class="img-fluid rounded mb-4" src="img/portfolio/tagheez5.jpg" alt="تأسيسات الكهرباء للتكييف">
+          <h4 class="mb-2">تأسيسات الكهرباء للتكييف</h4>
+          <p class="text-muted mb-0">تجهيز جميع التوصيلات الكهربائية الخاصة بالتكييف وفق معايير الأمان العالمية وبأجود الخامات.</p>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+        <a class="service-item d-block rounded text-center h-100 p-4" href="">
+          <img class="img-fluid rounded mb-4" src="img/portfolio/1.jpg" alt="تجهيز مواسير صرف التكييف">
+          <h4 class="mb-2">تجهيز مواسير صرف التكييف</h4>
+          <p class="text-muted mb-0">تنفيذ صرف المياه الخاصة بوحدات التكييف بشكل احترافي يمنع أي تسريب أو انسداد.</p>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+        <a class="service-item d-block rounded text-center h-100 p-4" href="">
+          <img class="img-fluid rounded mb-4" src="img/portfolio/tagheez6.jpg" alt="تجهيز مواقع المشاريع">
+          <h4 class="mb-2">تجهيز مواقع المشاريع</h4>
+          <p class="text-muted mb-0">نقوم بتجهيز كامل مواقع المشاريع (شركات – مولات – عمارات – فيلات) لتأسيس أنظمة التكييف المركزية والمنفصلة.</p>
+        </a>
+      </div>
+
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+        <a class="service-item d-block rounded text-center h-100 p-4" href="">
+          <img class="img-fluid rounded mb-4" src="img/portfolio/tagheez4.jpg" alt="استشارات التأسيس">
+          <h4 class="mb-2">استشارات وحلول التأسيس</h4>
+          <p class="text-muted mb-0">نقدم لك استشارات فنية دقيقة لتحديد أنسب أماكن تركيب الأجهزة ومسارات المواسير قبل التنفيذ.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Service End -->
+<!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <div class="row gx-3 h-100">
+                    <div class="col-6 align-self-start wow fadeInUp" data-wow-delay="0.1s">
+                        <img class="img-fluid" src="img/portfolio/1.jpg" alt="تأسيس مواسير التكييف">
+                    </div>
+                    <div class="col-6 align-self-end wow fadeInDown" data-wow-delay="0.1s">
+                        <img class="img-fluid" src="img/technician-working-air-conditioner.jpg" alt="تجهيزات التكييف">
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                <p class="fw-medium text-uppercase text-warning mb-2">عن الشركة</p>
+                <h1 class="display-5 mb-4">خبراء تأسيس مواسير التكييف بخامات أصلية ومعايير احترافية</h1>
+                <p class="mb-4">
+                    في <strong>شركة كول بوينت</strong> نُقدم خدمات تأسيس مواسير التكييفات لجميع أنواع الأجهزة (سبليت – مركزي – كونسيلد)
+                    باستخدام <strong>أفضل الخامات والمواسير الجنوب أفريقية الأصلية</strong> لضمان أعلى درجات الجودة والأمان.
+                    نحرص على دقة التنفيذ وسلامة التصميم لتفادي أي تسريبات مستقبلية وتحقيق أفضل أداء لنظام التكييف في منزلك أو مشروعك.
+                </p>
+                <div class="d-flex align-items-center mb-4">
+                    <div class="flex-shrink-0 bg-warning p-4">
+                        <h1 class="display-2">15</h1>
+                        <h5 class="text-white">سنة من</h5>
+                        <h5 class="text-white">الخبرة</h5>
+                    </div>
+                    <div class="ms-4">
+                        <p><i class="fa fa-check text-warning me-2"></i>تأسيس مواسير تكييفات سبليت بخامات أصلية</p>
+                        <p><i class="fa fa-check text-warning me-2"></i>استخدام مواسير جنوب أفريقية عالية الجودة</p>
+                        <p><i class="fa fa-check text-warning me-2"></i>تنفيذ تأسيس الأنظمة المركزية باحترافية عالية</p>
+                        <p class="mb-0"><i class="fa fa-check text-warning me-2"></i>ضمان على التأسيس وجودة الخامات المستخدمة</p>
+                    </div>
+                </div>
+                <div class="row pt-2">
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center">
+                            <div class="flex-shrink-0 btn-lg-square rounded-circle bg-warning">
+                                <i class="fa fa-envelope-open text-white"></i>
+                            </div>
+                            <div class="ms-3">
+                                <p class="mb-2">راسلنا عبر البريد الإلكتروني</p>
+                                <h5 class="mb-0">coolpoint@gmail.com</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center">
+                            <div class="flex-shrink-0 btn-lg-square rounded-circle bg-warning">
+                                <i class="fa fa-phone-alt text-white"></i>
+                            </div>
+                            <div class="ms-3">
+                                <p class="mb-2">اتصل بنا</p>
+                                <h5 class="mb-0">+20 155 346 2502</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+<!-- Feature Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="h-100">
+                    <h6 class="section-title bg-white text-start text-warning pe-3">لماذا تختارنا؟</h6>
+                    <h1 class="display-6 mb-4">لماذا يثق فينا العملاء؟ تعرف على مميزات تأسيسنا الاحترافي!</h1>
+                    <p class="mb-4">
+                        في <strong>كول بوينت</strong> نُقدم خدمات تأسيس مواسير التكييف بمعايير دقيقة وجودة عالية، 
+                        باستخدام <strong>أفضل الخامات مثل المواسير الجنوب أفريقية الأصلية</strong> لضمان كفاءة نظام التكييف واستمراريته لسنوات طويلة.
+                        نحن نؤمن أن التأسيس السليم هو سر نجاح أي نظام تكييف، لذلك نحرص على تنفيذ كل مشروع بأعلى درجات الدقة والمهنية.
+                    </p>
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <div class="skill">
+                                <div class="d-flex justify-content-between">
+                                    <p class="mb-2">جودة الخامات المستخدمة</p>
+                                    <p class="mb-2">100%</p>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="skill">
+                                <div class="d-flex justify-content-between">
+                                    <p class="mb-2">دقة التأسيس والتنفيذ</p>
+                                    <p class="mb-2">99%</p>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="skill">
+                                <div class="d-flex justify-content-between">
+                                    <p class="mb-2">رضا العملاء</p>
+                                    <p class="mb-2">98%</p>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="img-border">
+                    <img class="img-fluid" src="img/portfolio/tagheez8.jpg" alt="تأسيس مواسير التكييف بخامات عالية الجودة">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Feature End -->
+
+<!-- Features Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5">
+            <!-- القسم النصي -->
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <h1 class="display-6 mb-5">لماذا يختار العملاء كول بوينت في تأسيس مواسير التكييف؟</h1>
+                <p class="mb-5">
+                    في <strong>كول بوينت</strong> نُقدّم خدمات تأسيس مواسير التكييف بأعلى معايير الجودة،
+                    مع استخدام <strong>أفضل الخامات مثل المواسير الجنوب أفريقية الأصلية</strong> لضمان كفاءة وأداء ممتاز يدوم لسنوات.
+                    نهتم بأدق التفاصيل من اختيار المواد وحتى مرحلة التنفيذ لتقديم تأسيس احترافي يضمن راحة ورضا عملائنا.
+                </p>
+
+                <div class="d-flex mb-5">
+                    <div class="flex-shrink-0 btn-square bg-warning rounded-circle" style="width: 90px; height: 90px;">
+                        <img class="img-fluid" src="img/icon/icon-08-light.png" alt="خامات عالية الجودة">
+                    </div>
+                    <div class="ms-4">
+                        <h5 class="mb-3">نستخدم أفضل الخامات</h5>
+                        <span>
+                            نستخدم مواسير جنوب أفريقية عالية الجودة تتحمل الضغط والعوامل الجوية،
+                            مما يضمن أداءً ممتازًا واستمرارية طويلة للنظام.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="d-flex mb-5">
+                    <div class="flex-shrink-0 btn-square bg-warning rounded-circle" style="width: 90px; height: 90px;">
+                        <img class="img-fluid" src="img/icon/icon-10-light.png" alt="تنفيذ احترافي">
+                    </div>
+                    <div class="ms-4">
+                        <h5 class="mb-3">تنفيذ احترافي ودقة عالية</h5>
+                        <span>
+                            نقوم بالتأسيس وفق المعايير الهندسية الصحيحة لضمان أفضل توزيع للهواء وأعلى كفاءة للتبريد.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="d-flex mb-0">
+                    <div class="flex-shrink-0 btn-square bg-warning rounded-circle" style="width: 90px; height: 90px;">
+                        <img class="img-fluid" src="img/icon/icon-06-light.png" alt="إشراف فني وضمان">
+                    </div>
+                    <div class="ms-4">
+                        <h5 class="mb-3">إشراف فني وضمان شامل</h5>
+                        <span>
+                            جميع أعمال التأسيس تتم تحت إشراف فنيين متخصصين، مع تقديم ضمان شامل على جودة العمل والخامات المستخدمة.
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم الخاص بالصورة -->
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="position-relative rounded overflow-hidden h-100" style="min-height: 400px;">
+                    <img class="position-absolute w-100 h-100" src="img/portfolio/tagheez1.jpg" alt="تأسيس مواسير التكييف بجودة عالية" style="object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Features End -->
+<!-- Project Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <h6 class="section-title bg-white text-center text-warning px-3">مشاريعنا</h6>
+            <h1 class="display-6 mb-4">بعض من أعمال تأسيس وتوريد مواسير التكييف</h1>
+            <p class="text-muted">نقدم في كول بوينت مجموعة من المشاريع المنفذة بأعلى معايير الجودة باستخدام أفضل الخامات الجنوب أفريقية لضمان كفاءة طويلة المدى.</p>
+        </div>
+
+        <div class="owl-carousel project-carousel wow fadeInUp" data-wow-delay="0.1s">
+            
+            <div class="project-item border rounded h-100 p-4" data-dot="01">
+                <div class="position-relative mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio/1.jpg" alt="تأسيس مواسير سبليت">
+                    <a href="img/portfolio/1.jpg" data-lightbox="project"><i class="fa fa-eye fa-2x"></i></a>
+                </div>
+                <h6>تأسيس مواسير تكييف سبليت</h6>
+                <span>تنفيذ تأسيس داخلي بجودة عالية باستخدام مواسير جنوب أفريقية أصلية.</span>
+            </div>
+
+            <div class="project-item border rounded h-100 p-4" data-dot="02">
+                <div class="position-relative mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio/tagheez9.jpg" alt="تجهيز مواسير تحت البلاط">
+                    <a href="img/portfolio/tagheez9.jpg" data-lightbox="project"><i class="fa fa-eye fa-2x"></i></a>
+                </div>
+                <h6>تجهيز مواسير تحت البلاط</h6>
+                <span>تنفيذ احترافي لتأسيس المواسير قبل التشطيب مع عزل حراري متكامل.</span>
+            </div>
+
+            <div class="project-item border rounded h-100 p-4" data-dot="03">
+                <div class="position-relative mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio/tagheez10.jpg" alt="تركيب مواسير في السقف المستعار">
+                    <a href="img/portfolio/tagheez10.jpg" data-lightbox="project"><i class="fa fa-eye fa-2x"></i></a>
+                </div>
+                <h6>تأسيس مواسير في السقف المستعار</h6>
+                <span>تنفيذ أنيق وخفي دون أي تأثير على الديكور العام للمكان.</span>
+            </div>
+
+            <div class="project-item border rounded h-100 p-4" data-dot="04">
+                <div class="position-relative mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio/tagheez11.jpg" alt="تركيب أنظمة مركزية">
+                    <a href="img/portfolio/tagheez11.jpg" data-lightbox="project"><i class="fa fa-eye fa-2x"></i></a>
+                </div>
+                <h6>تأسيس أنظمة تكييف مركزية</h6>
+                <span>تنفيذ كامل للأنظمة المركزية للمصانع والمباني الإدارية وفق المواصفات العالمية.</span>
+            </div>
+
+            <div class="project-item border rounded h-100 p-4" data-dot="05">
+                <div class="position-relative mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio/5.jpg" alt="حوامل التكييف">
+                    <a href="img/portfolio/5.jpg" data-lightbox="project"><i class="fa fa-eye fa-2x"></i></a>
+                </div>
+                <h6>تأسيس حوامل وحدات التكييف</h6>
+                <span>تصنيع وتثبيت حوامل قوية مقاومة للصدأ حسب أوزان الوحدة الخارجية.</span>
+            </div>
+
+            <div class="project-item border rounded h-100 p-4" data-dot="06">
+                <div class="position-relative mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio/6.jpg" alt="مشاريع فنادق ومنتجعات">
+                    <a href="img/portfolio/6.jpg" data-lightbox="project"><i class="fa fa-eye fa-2x"></i></a>
+                </div>
+                <h6>مشاريع تأسيس للفنادق والمنتجعات</h6>
+                <span>تنفيذ كامل لتأسيس خطوط التكييف المركزية في المشاريع السياحية الكبرى.</span>
+            </div>
+
+            <div class="project-item border rounded h-100 p-4" data-dot="07">
+                <div class="position-relative mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio/tagheez4.jpg" alt="مشروعات سكنية">
+                    <a href="img/portfolio/tagheez4.jpg" data-lightbox="project"><i class="fa fa-eye fa-2x"></i></a>
+                </div>
+                <h6>تأسيس تكييفات للمشروعات السكنية</h6>
+                <span>من الفيلات إلى الأبراج، نقدم حلول تأسيس تكييف كاملة تلائم كل تصميم.</span>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Project End -->
+    
+
+    <!-- Testimonial Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <h6 class="section-title bg-white text-center text-warning px-3">عملائنا</h6>
+                <h1 class="display-6 mb-4">بعض اراء عملائنا!</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
+                <div class="testimonial-item bg-light rounded p-4">
+                    <img style="width: 100%; height: 100%;" src="img/testat/dd.png" alt=""> 
+                                   </div>
+                <div class="testimonial-item bg-light rounded p-4">
+                    <img style="width: 100%; height: 100%;" src="img/testat/Screenshot 2025-03-24 141040.png" alt="">                </div>
+                <div class="testimonial-item bg-light rounded p-4">
+                   
+                    <img style="width: 100%; height: 100%;" src="img/testat/Screenshot 2025-03-24 141018.png" alt="">
+                   </div>
+                <div class="testimonial-item bg-light rounded p-4">
+                   
+                  <img style="width: 100%; height: 100%;" src="img/testat/Screenshot 2025-03-24 141101.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+    <div class="row mb-5">
+        <div class="col-12 wow fadeInUp" data-wow-delay="0.1s">
+        <iframe class="w-100"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3368.9430661158804!2d31.627631160593708!3d30.108142329949157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145815c9d4bed03b%3A0xd7fbf1d9f1bc2a99!2z2YPZiNmI2YQg2KjZiNmK2YbYqiDZhNmE2KrZg9mK2YrZgdin2Kog2LXZitin2YbZhyDYqtix2YPZitio2KfYqiDYqNmK2Lkg2LTYsdin2KEg2KrYo9iz2YrYsyDZhdmI2KfYs9mK2LEg2KfZhNmB2LHZitmI2YY!5e0!3m2!1sar!2seg!4v1742817638870!5m2!1sar!2seg"
+            frameborder="0" style="min-height: 450px; border:0;" allowfullscreen="" aria-hidden="false"
+            tabindex="0"></iframe>
+        </div>
+    </div>
+
+   <p style="text-align: center;"><a class="btn btn-success rounded-pill py-3 px-5"  href="tel:+201553462502">01553462502</a></p> 
+     
+   <!-- Footer Start -->
+<div class="container-fluid bg-dark footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <!-- شعار ومعلومات عن الشركة -->
+            <div class="col-md-6">
+                <h1 class="text-white mb-4">
+                    <img class="img-fluid me-3" src="img/icon/icon-02-light.png" alt="">
+                    كول بوينت
+                </h1>
+                <span>
+                    شركة خدماتي متخصصة في صيانة وتركيب التكييفات، نقدم حلولاً مبتكرة لضمان جودة الهواء وراحة عملائنا في منازلهم ومكاتبهم.
+                </span>
+            </div>
+            <!-- النشرة البريدية -->
+            <div class="col-md-6">
+                <h5 class="text-light mb-4">النشرة البريدية</h5>
+                <p>
+                    اشترك للحصول على آخر الأخبار والعروض الخاصة بصيانة التكييفات.
+                </p>
+                <div class="position-relative">
+                    <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text" placeholder="بريدك الإلكتروني">
+                    <button type="button" class="btn btn- py-2 px-3 position-absolute top-0 end-0 mt-2 me-2">اشترك</button>
+                </div>
+            </div>
+            <!-- التواصل -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-light mb-4">تواصل معنا</h5>
+                <p><i class="fa fa-phone-alt me-3"></i>01553462502</p>
+               
+            </div>
+            <!-- خدماتنا -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-light mb-4">خدماتنا</h5>
+                <a class="btn btn-link" href="tarkeeb.html">تركيب التكييفات</a>
+                <a class="btn btn-link" href="tagheez.html">تجهيزات التكيف</a>
+                <a class="btn btn-link" href="syana.html">صيانات التكيف</a>
+            </div>
+            <!-- روابط سريعة -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-light mb-4">روابط سريعة</h5>
+                <a class="btn btn-link" href="about.html">من نحن</a>
+                <a class="btn btn-link" href="service.html">خدماتنا</a>
+            </div>
+            <!-- تواصل اجتماعي -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-light mb-4">تابعنا</h5>
+                <div class="d-flex">
+                    <a class="btn btn-square rounded-circle me-1" href="https://www.facebook.com/share/163dEAvaUM/"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- حقوق الطبع والنشر -->
+    <div class="container-fluid copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a href="#">كول بوينت</a>، جميع الحقوق محفوظة.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. ***/-->
+                    <a href="https://htmlcodex.com"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Contact End -->
+<style>
+    /* تنسيق أيقونة الواتساب */
+    .whatsapp-icon {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 60px;
+        height: 60px;
+        background-color: #25D366;
+        color: #fff;
+        border-radius: 50%;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        text-decoration: none;
+        transition: transform 0.3s;
+    }
+    
+    .whatsapp-icon i {
+        font-size: 30px;
+    }
+    
+    .whatsapp-icon:hover {
+        transform: scale(1.1);
+    }
+    
+    /* تنسيق أيقونة الاتصال */
+    .call-icon {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 60px;
+        height: 60px;
+        background-color: #007BFF;
+        color: #fff;
+        border-radius: 50%;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        text-decoration: none;
+        transition: transform 0.3s;
+    }
+    
+    .call-icon i {
+        font-size: 30px;
+    }
+    
+    .call-icon:hover {
+        transform: scale(1.1);
+    }
+    
+    /* استعلامات الوسائط لتحسين عرض الأيقونات على الشاشات الصغيرة */
+    @media (max-width: 767px) {
+        .whatsapp-icon,
+        .call-icon {
+            width: 50px;
+            height: 50px;
+            bottom: 15px;
+        }
+    
+        .whatsapp-icon i,
+        .call-icon i {
+            font-size: 25px;
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .whatsapp-icon,
+        .call-icon {
+            width: 40px;
+            height: 40px;
+            bottom: 10px;
+        }
+    
+        .whatsapp-icon i,
+        .call-icon i {
+            font-size: 20px;
+        }
+    }
+    
+    </style>
+    
+    <a href="https://wa.me/+2001156947501" class="whatsapp-icon" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    
+        <!-- أيقونة الاتصال -->
+        <a href="tel:+201553462502" class="call-icon" target="_blank">
+            <i class="fas fa-phone"></i>
+        </a>
+    
+    
+
+<!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-warning btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
